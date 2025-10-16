@@ -1,0 +1,329 @@
+import 'package:flutter/material.dart';
+class OnboardingScreen1 extends StatefulWidget {
+	const OnboardingScreen1({super.key});
+	@override
+		OnboardingScreen1State createState() => OnboardingScreen1State();
+	}
+class OnboardingScreen1State extends State<OnboardingScreen1> {
+	@override
+	Widget build(BuildContext context) {
+		return Scaffold(
+			body: SafeArea(
+				child: Container(
+					constraints: const BoxConstraints.expand(),
+					color: Color(0xFFFFFFFF),
+					child: Column(
+						crossAxisAlignment: CrossAxisAlignment.start,
+						children: [
+							Expanded(
+								child: Container(
+									decoration: BoxDecoration(
+										borderRadius: BorderRadius.circular(24),
+										color: Color(0xFFFBFBFB),
+									),
+									width: double.infinity,
+									height: double.infinity,
+									child: SingleChildScrollView(
+										child: Column(
+											crossAxisAlignment: CrossAxisAlignment.start,
+											children: [
+												IntrinsicHeight(
+													child: Container(
+														padding: const EdgeInsets.symmetric(vertical: 16),
+														margin: const EdgeInsets.only( bottom: 16, left: 12, right: 12),
+														width: double.infinity,
+														child: Row(
+															children: [
+																Expanded(
+																	child: IntrinsicHeight(
+																		child: Container(
+																			padding: const EdgeInsets.only( bottom: 1),
+																			margin: const EdgeInsets.only( left: 29, right: 12),
+																			width: double.infinity,
+																			child: Column(
+																				children: [
+																					Text(
+																						"9:41",
+																						style: TextStyle(
+																							color: Color(0xFF000000),
+																							fontSize: 17,
+																							fontWeight: FontWeight.bold,
+																						),
+																					),
+																				]
+																			),
+																		),
+																	),
+																),
+																IntrinsicWidth(
+																	child: IntrinsicHeight(
+																		child: Container(
+																			margin: const EdgeInsets.only( right: 7),
+																			child: Row(
+																				children: [
+																					IntrinsicWidth(
+																						child: IntrinsicHeight(
+																							child: Container(
+																								margin: const EdgeInsets.only( right: 7),
+																								child: Row(
+																									children: [
+																										Container(
+																											decoration: BoxDecoration(
+																												borderRadius: BorderRadius.circular(1),
+																												color: Color(0xFF000000),
+																											),
+																											margin: const EdgeInsets.only( right: 3),
+																											width: 3,
+																											height: 4,
+																											child: SizedBox(),
+																										),
+																										Container(
+																											decoration: BoxDecoration(
+																												borderRadius: BorderRadius.circular(1),
+																												color: Color(0xFF000000),
+																											),
+																											margin: const EdgeInsets.only( right: 2),
+																											width: 3,
+																											height: 7,
+																											child: SizedBox(),
+																										),
+																										Container(
+																											decoration: BoxDecoration(
+																												borderRadius: BorderRadius.circular(1),
+																												color: Color(0xFF000000),
+																											),
+																											margin: const EdgeInsets.only( right: 2),
+																											width: 3,
+																											height: 9,
+																											child: SizedBox(),
+																										),
+																										Container(
+																											decoration: BoxDecoration(
+																												borderRadius: BorderRadius.circular(1),
+																												color: Color(0xFF000000),
+																											),
+																											width: 3,
+																											height: 12,
+																											child: SizedBox(),
+																										),
+																									]
+																								),
+																							),
+																						),
+																					),
+																					IntrinsicWidth(
+																						child: IntrinsicHeight(
+																							child: Container(
+																								margin: const EdgeInsets.only( right: 6),
+																								child: Column(
+																									crossAxisAlignment: CrossAxisAlignment.start,
+																									children: [
+																										Container(
+																											width: 15,
+																											height: 11,
+																											child: Image.network(
+																												"https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/a8bb1fe7-9e5f-45ec-ba08-6f1ab08c636d",
+																												fit: BoxFit.fill,
+																											)
+																										),
+																									]
+																								),
+																							),
+																						),
+																					),
+																					Container(
+																						width: 28,
+																						height: 14,
+																						child: Image.network(
+																							"https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/49ec0620-381a-4022-8720-650ad4e4f452",
+																							fit: BoxFit.fill,
+																						)
+																					),
+																				]
+																			),
+																		),
+																	),
+																),
+															]
+														),
+													),
+												),
+												IntrinsicHeight(
+													child: Container(
+														margin: const EdgeInsets.only( bottom: 9, left: 18, right: 18),
+														width: double.infinity,
+														child: Row(
+															mainAxisAlignment: MainAxisAlignment.spaceBetween,
+															children: [
+																Text(
+																	"تخطي",
+																	style: TextStyle(
+																		color: Color(0xFF000000),
+																		fontSize: 16,
+																	),
+																),
+																IntrinsicWidth(
+																	child: IntrinsicHeight(
+																		child: Container(
+																			decoration: BoxDecoration(
+																				borderRadius: BorderRadius.circular(5),
+																				color: Color(0xFFB4F3DF),
+																			),
+																			padding: const EdgeInsets.only( top: 4, bottom: 4, left: 8, right: 8),
+																			child: Row(
+																				children: [
+																					IntrinsicWidth(
+																						child: IntrinsicHeight(
+																							child: Container(
+																								margin: const EdgeInsets.only( right: 9),
+																								child: Row(
+																									children: [
+																										Container(
+																											margin: const EdgeInsets.only( right: 5),
+																											width: 24,
+																											height: 24,
+																											child: Image.network(
+																												"https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/0e96379b-f401-4a8d-8f06-c2159e10f54a",
+																												fit: BoxFit.fill,
+																											)
+																										),
+																										Text(
+																											"English",
+																											style: TextStyle(
+																												color: Color(0xFF000000),
+																												fontSize: 14,
+																												fontWeight: FontWeight.bold,
+																											),
+																										),
+																									]
+																								),
+																							),
+																						),
+																					),
+																					IntrinsicWidth(
+																						child: IntrinsicHeight(
+																							child: Column(
+																								crossAxisAlignment: CrossAxisAlignment.start,
+																								children: [
+																									Container(
+																										width: 13,
+																										height: 7,
+																										child: Image.network(
+																											"https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/d83da472-ae3c-49bb-845b-90e1d5133401",
+																											fit: BoxFit.fill,
+																										)
+																									),
+																								]
+																							),
+																						),
+																					),
+																				]
+																			),
+																		),
+																	),
+																),
+															]
+														),
+													),
+												),
+												IntrinsicHeight(
+													child: Container(
+														padding: const EdgeInsets.only( top: 39, bottom: 15),
+														margin: const EdgeInsets.only( bottom: 55),
+														width: double.infinity,
+														decoration: BoxDecoration(
+															borderRadius: BorderRadius.circular(24),
+															image: DecorationImage(
+																image: NetworkImage("https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/3637bca4-ac35-4a52-9a46-3dc92b6a6e42"),
+																fit: BoxFit.cover
+															),
+														),
+														child: Column(
+															crossAxisAlignment: CrossAxisAlignment.start,
+															children: [
+																Container(
+																	margin: const EdgeInsets.only( bottom: 367, left: 120, right: 15),
+																	width: double.infinity,
+																	child: Text(
+																		"راحتك تهمنا مع معكـــاز تتابع صحتك خطوة بخطوة وتعيش يومك وأنت مطمّن",
+																		style: TextStyle(
+																			color: Color(0xFF000000),
+																			fontSize: 24,
+																			fontWeight: FontWeight.bold,
+																		),
+																		textAlign: TextAlign.right,
+																	),
+																),
+																IntrinsicHeight(
+																	child: Container(
+																		margin: const EdgeInsets.only( bottom: 45),
+																		width: double.infinity,
+																		child: Column(
+																			children: [
+																				Container(
+																					decoration: BoxDecoration(
+																						borderRadius: BorderRadius.circular(24),
+																					),
+																					width: 46,
+																					height: 10,
+																					child: ClipRRect(
+																						borderRadius: BorderRadius.circular(24),
+																						child: Image.network(
+																							"https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/e6f16d82-2a4b-48b4-a53f-85c38f064741",
+																							fit: BoxFit.fill,
+																						)
+																					)
+																				),
+																			]
+																		),
+																	),
+																),
+																InkWell(
+																	onTap: () { print('Pressed'); },
+																	child: IntrinsicHeight(
+																		child: Container(
+																			decoration: BoxDecoration(
+																				borderRadius: BorderRadius.circular(12),
+																				gradient: LinearGradient(
+																					begin: Alignment(1, 1),
+																					end: Alignment(-1, 1),
+																					colors: [
+																						Color(0xFF008EFC),
+																						Color(0xFF5CE5B9),
+																					],
+																				),
+																			),
+																			padding: const EdgeInsets.symmetric(vertical: 14),
+																			margin: const EdgeInsets.symmetric(horizontal: 16),
+																			width: double.infinity,
+																			child: Column(
+																				children: [
+																					Text(
+																						"التالي",
+																						style: TextStyle(
+																							color: Color(0xFF030712),
+																							fontSize: 16,
+																							fontWeight: FontWeight.bold,
+																						),
+																					),
+																				]
+																			),
+																		),
+																	),
+																),
+															]
+														),
+													),
+												),
+											],
+										)
+									),
+								),
+							),
+						],
+					),
+				),
+			),
+		);
+	}
+}
